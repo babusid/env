@@ -60,9 +60,7 @@
       "opencode"
     ];
     casks = [
-      "ghostty"
       "raycast"
-      "codex"
       "claude-code"
     ];
   };

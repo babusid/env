@@ -30,12 +30,8 @@ for _, lsp in ipairs(generic_servers) do
   setup(lsp)
 end
 
--- jdtls with lombok javaagent (project uses lombok annotations)
-local lombok_jar = vim.fn.stdpath("data") .. "/mason/packages/jdtls/lombok.jar"
-setup("jdtls", {
-  cmd_env = {
-    JDTLS_JVM_ARGS = "-javaagent:" .. lombok_jar,
-  },
+setup("rust_analyzer", {
+  cmd = { vim.env.NVIM_RUST_ANALYZER or "rust-analyzer" },
 })
 
 -- python stuff

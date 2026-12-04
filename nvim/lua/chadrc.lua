@@ -7,6 +7,7 @@ local M = {}
 
 M.base46 = {
 	theme = "rex_misty_forest",
+	theme_toggle = { "rex_buttercream_diner", "rex_misty_forest" },
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
